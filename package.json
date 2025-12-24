@@ -1,0 +1,43 @@
+{
+  "name": "apifox-import-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for importing OpenAPI data to Apifox",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "apifox-import-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc && node dist/index.js",
+    "watch": "tsc --watch",
+    "test:prepare": "npm run build",
+    "publish:npm": "npm run build && npm publish"
+  },
+  "keywords": [
+    "mcp",
+    "apifox",
+    "openapi",
+    "swagger",
+    "import"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "@types/express": "^5.0.6",
+    "express": "^5.2.1",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "typescript": "^5.7.2"
+  }
+}

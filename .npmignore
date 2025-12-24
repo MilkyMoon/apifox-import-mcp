@@ -1,0 +1,25 @@
+# 源代码
+src/
+*.ts
+tsconfig.json
+
+# 测试文件
+test/
+*.test.ts
+*.spec.ts
+
+# 文档
+*.md
+!README.md
+
+# 环境变量
+.env
+.env.*
+
+# 配置文件
+.vscode/
+*.code-workspace
+
+# 其他
+.gitignore
+.npmignore
