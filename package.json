@@ -28,8 +28,16 @@
     "swagger",
     "import"
   ],
-  "author": "",
+  "author": "MilkyMoon",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MilkyMoon/apifox-import-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/MilkyMoon/apifox-import-mcp/issues"
+  },
+  "homepage": "https://github.com/MilkyMoon/apifox-import-mcp#readme",
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.0.4",
     "@types/express": "^5.0.6",
