@@ -13,9 +13,9 @@
   "servers": {
     "apifox-import": {
       "command": "npx",
-      "args": ["-y", "apifox-import-mcp", "--project-id", "2877343"],
+      "args": ["-y", "apifox-import-mcp", "--project-id", "<your-project-id>"],
       "env": {
-        "APIFOX_ACCESS_TOKEN": "your-access-token"
+        "APIFOX_ACCESS_TOKEN": "<your-access-token>"
       }
     }
   }
